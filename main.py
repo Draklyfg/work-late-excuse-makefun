@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "AlibiTap writes a believable late-to-work excuse in one tap, like: 'My neighbor's parrot reset my 7 a.m. alarm to a lullaby.'"
+ENTRY = "AlibiTap drafts a boss-ready excuse for being late in one tap, like: 'My neighbor's parrot learned my alarm, then snoozed it in my voice.'"
 
 
 def main():
